@@ -103,8 +103,10 @@
       'story.essaysBtn': 'Lee mis ensayos completos (PDF, en inglés)',
 
       // Résumé
-      'cv.btnEn': 'Descargar CV (inglés)',
-      'cv.btnEs': 'Descargar CV (español)',
+      'cv.marketingLabel': 'CV Marketing',
+      'cv.businessLabel': 'CV Negocios',
+      'cv.dlEn': 'Descargar en inglés',
+      'cv.dlEs': 'Descargar en español',
       'cv.experience': 'Experiencia',
       'cv.job1Title': 'Placement Coordinator y Marketing Digital',
       'cv.job1Meta': 'Sep. 2025 – Actualidad · Panamá, EE.UU. y remoto',
@@ -159,7 +161,7 @@
       'lead.l5Title': 'Ayudando a nuevos estudiantes internacionales',
       'lead.l5Text': 'Les doy tours por Sterling y consejos a los freshmen internacionales para que se sientan en casa en un pueblo pequeño.',
       'lead.l6Title': 'Voluntario',
-      'lead.l6Text': 'Participé en 13 jornadas de trabajo comunitario.',
+      'lead.l6Text': 'Participé en más de 10 jornadas de trabajo comunitario.',
 
       // Brand
       'brand.headline': 'Moderno. <span>Organizado.</span> Entretenido.',
@@ -244,16 +246,16 @@
     updateMenuLabel();
   }
 
-  // Show the CV in the current language first (and as the main red button)
+  // In each CV group, show the current language first (as the main red button)
   function orderCvButtons(lang) {
-    var wrap = document.getElementById('cv-buttons');
-    if (!wrap) return;
-    var first = wrap.querySelector('[data-cv="' + lang + '"]');
-    var other = wrap.querySelector('[data-cv]:not([data-cv="' + lang + '"])');
-    if (!first || !other) return;
-    wrap.insertBefore(first, wrap.firstChild);
-    first.classList.add('btn-primary'); first.classList.remove('btn-outline');
-    other.classList.add('btn-outline'); other.classList.remove('btn-primary');
+    $all('.cv-buttons').forEach(function (wrap) {
+      var first = wrap.querySelector('[data-cv="' + lang + '"]');
+      var other = wrap.querySelector('[data-cv]:not([data-cv="' + lang + '"])');
+      if (!first || !other) return;
+      wrap.insertBefore(first, wrap.firstChild);
+      first.classList.add('btn-primary'); first.classList.remove('btn-outline');
+      other.classList.add('btn-outline'); other.classList.remove('btn-primary');
+    });
   }
 
   function saveLang(lang) {

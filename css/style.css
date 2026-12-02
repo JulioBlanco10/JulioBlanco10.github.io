@@ -623,7 +623,26 @@ html:not(.js) .header-inner { height: auto; flex-wrap: wrap; padding: 10px 20px;
 @media (min-width: 760px) { .two-cards { grid-template-columns: 1fr 1fr; gap: 24px; } }
 
 /* ---------- Résumé ---------- */
-.cv-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin: -12px 0 8px; }
+.cv-downloads { display: grid; gap: 14px; margin: -12px 0 8px; }
+.cv-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  padding: 14px 18px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.cv-group-label {
+  min-width: 130px;
+  font-family: var(--font-head);
+  font-weight: 600;
+  color: var(--navy);
+}
+.cv-buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (min-width: 900px) { .cv-downloads { grid-template-columns: 1fr 1fr; gap: 20px; } }
 
 .resume-grid { display: grid; gap: 32px; }
 @media (min-width: 960px) {
@@ -935,7 +954,7 @@ html:not(.js) .header-inner { height: auto; flex-wrap: wrap; padding: 10px 20px;
 
 /* ---------- Print ---------- */
 @media print {
-  .site-header, .to-top, .hero-buttons, .cv-buttons { display: none !important; }
+  .site-header, .to-top, .hero-buttons, .cv-downloads { display: none !important; }
   .js .reveal { opacity: 1 !important; transform: none !important; }
 }
 

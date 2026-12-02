@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Julio Blanco · Senior Portfolio</title>
+  <meta name="description" content="Portfolio of Julio Blanco, a bilingual Business Administration student with a Minor in Marketing at Sterling College (Class of 2027).">
+  <meta name="theme-color" content="#0F1F3D">
+
+  <!-- Open Graph (how the link looks when shared) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Julio Blanco · Senior Portfolio">
+  <meta property="og:description" content="Business Administration student · Minor in Marketing · Class of 2027 · Sterling College">
+  <meta property="og:url" content="https://julioblanco10.github.io/">
+  <meta property="og:image" content="https://julioblanco10.github.io/assets/img/julio-blanco.jpg">
+  <meta property="og:image:alt" content="Julio Blanco, professional portrait">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon: "JB" monogram -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1F3D'/%3E%3Crect x='12' y='50' width='40' height='4' rx='2' fill='%23D52B1E'/%3E%3Ctext x='32' y='42' font-family='Arial,Helvetica,sans-serif' font-size='28' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EJB%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Skip to content</a>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#home" aria-label="Julio Blanco">
+        <span class="logo-mark" aria-hidden="true">JB</span>
+        <span class="logo-name">Julio Blanco</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation" data-i18n-attr="aria-label:ui.navLabel">
+        <ul class="nav-list">
+          <li><a href="#home" data-i18n="nav.home">Home</a></li>
+          <li><a href="#story" data-i18n="nav.story">My Story</a></li>
+          <li><a href="#resume" data-i18n="nav.resume">Résumé</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#leadership" data-i18n="nav.leadership">Leadership</a></li>
+          <li><a href="#brand" data-i18n="nav.brand">Brand</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language" data-i18n-attr="aria-label:ui.langLabel">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+        </div>
+        <button type="button" class="menu-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu" data-i18n-attr="aria-label:ui.menuOpen">
+          <span class="menu-bar" aria-hidden="true"></span>
+          <span class="menu-bar" aria-hidden="true"></span>
+          <span class="menu-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HOME / HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-name">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-label" data-i18n="hero.label">Senior Portfolio · Sterling College</p>
+          <h1 id="hero-name">Julio Blanco</h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">Business Administration student · Minor in Marketing · Class of 2027</p>
+          <p class="hero-intro" data-i18n="hero.intro">I'm a bilingual business and marketing student from Chile. I left home at 18, learned to live and work in another culture, and I like to help people.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#resume" data-i18n="hero.btnResume">View my résumé</a>
+            <a class="btn btn-ghost" href="#contact" data-i18n="hero.btnContact">Get in touch</a>
+          </div>
+          <ul class="chips chips-hero" data-i18n="hero.chips">
+            <li>Modern</li><li>Organized</li><li>Fun</li>
+          </ul>
+        </div>
+        <div class="hero-photo">
+          <div class="photo-frame">
+            <div class="photo-clip"><img src="assets/img/julio-blanco.jpg" width="1080" height="1620"
+                 alt="Julio Blanco, professional portrait" data-i18n-attr="alt:hero.photoAlt"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats bar -->
+    <section class="stats" aria-label="Highlights" data-i18n-attr="aria-label:ui.statsLabel">
+      <div class="container">
+        <ul class="stats-grid reveal">
+          <li class="stat">
+            <span class="stat-number" data-count="75" data-suffix="+">75+</span>
+            <span class="stat-label" data-i18n="stats.families">international families supported</span>
+          </li>
+          <li class="stat">
+            <span class="stat-number" data-count="4">4</span>
+            <span class="stat-label" data-i18n="stats.seasons">college soccer seasons</span>
+          </li>
+          <li class="stat">
+            <span class="stat-number" data-count="2">2</span>
+            <span class="stat-label" data-i18n="stats.languages">languages</span>
+          </li>
+          <li class="stat">
+            <span class="stat-number" data-count="3.7" data-decimals="1">3.7</span>
+            <span class="stat-label" data-i18n="stats.gpa">GPA at Sterling College</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ MY STORY ============ -->
+    <section class="section" id="story" aria-labelledby="story-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">01</span>
+          <h2 id="story-title" data-i18n="nav.story">My Story</h2>
+        </header>
+
+        <div class="story-intro">
+          <p class="lead reveal" data-i18n="story.intro">I'm from Santiago, Chile. In 2023, I moved to the Chicago area to study at College of DuPage, and in 2024 I transferred to Sterling College in Kansas, where I study Business Administration and play soccer as a center back. My first year far from home was the hardest of my life, but it taught me to grow up, adapt, and never give up.</p>
+
+          <div class="photo photo-story reveal"><img src="assets/img/center-back.jpg" width="1400" height="1182" loading="lazy" alt="Julio Blanco playing as a center back for Sterling College" data-i18n-attr="alt:img.centerBack"></div>
+        </div>
+
+        <div class="verse-wrap">
+          <div class="photo photo-verse reveal"><img src="assets/img/prayer.jpg" width="1400" height="933" loading="lazy" alt="Julio Blanco praying with his teammates before a game" data-i18n-attr="alt:img.prayer"></div>
+          <figure class="verse-card reveal">
+            <h3 class="verse-title" data-i18n="story.verseTitle">My guiding verse</h3>
+            <blockquote>
+              <p data-i18n="story.verseQuote">“Let us not become weary in doing good, for at the proper time we will reap a harvest if we do not give up.”</p>
+            </blockquote>
+            <figcaption>
+              <cite data-i18n="story.verseRef">— Galatians 6:9 (NIV)</cite>
+              <p data-i18n="story.verseText">This verse reminds me that difficult moments are not permanent, and that hard work pays off at the right time.</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <h3 class="sub-title reveal" data-i18n="story.valuesTitle">Core values</h3>
+        <ul class="values-grid">
+          <li class="card value-card reveal">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v11h14V9"/><path d="M12 17.5s-3-1.8-3-3.8a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 2-3 3.8-3 3.8z"/></svg>
+            </span>
+            <h4 data-i18n="values.familyTitle">Family</h4>
+            <p data-i18n="values.familyText">Family comes first. I work for my goals for myself and for my family.</p>
+          </li>
+          <li class="card value-card reveal">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>
+            </span>
+            <h4 data-i18n="values.respectTitle">Respect</h4>
+            <p data-i18n="values.respectText">People cannot live or work together without it.</p>
+          </li>
+          <li class="card value-card reveal">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21v-9"/><path d="M12 12C12 7.5 8.5 5 4 5c0 4.5 3.5 7 8 7z"/><path d="M12 14c0-4 3-6.5 8-6.5 0 4-3 6.5-8 6.5z"/></svg>
+            </span>
+            <h4 data-i18n="values.humilityTitle">Humility</h4>
+            <p data-i18n="values.humilityText">My father taught me to put humility first.</p>
+          </li>
+          <li class="card value-card reveal">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M6 8.5h12"/></svg>
+            </span>
+            <h4 data-i18n="values.faithTitle">Faith</h4>
+            <p data-i18n="values.faithText">God has given me strength in my hardest moments.</p>
+          </li>
+          <li class="card value-card reveal">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2.5 4 2.5 4-2.5 4-2.5"/><path d="M9 9.5h.01M15 9.5h.01"/></svg>
+            </span>
+            <h4 data-i18n="values.funTitle">Fun</h4>
+            <p data-i18n="values.funText">Laughing and enjoying every day is what keeps a person standing.</p>
+          </li>
+        </ul>
+
+        <div class="mission-wrap">
+          <div class="photo photo-family reveal"><img src="assets/img/family-airport.jpg" width="1280" height="960" loading="lazy" alt="Julio Blanco with his family and friends at the airport in Santiago, Chile" data-i18n-attr="alt:img.family"></div>
+          <figure class="mission reveal">
+          <figcaption class="mission-label" data-i18n="story.missionLabel">My mission</figcaption>
+          <blockquote>
+            <p data-i18n="story.mission">“Always put family first; happiness and humility above all else, and let everything else fall into place.”</p>
+          </blockquote>
+          </figure>
+        </div>
+
+        <figure class="tattoo reveal">
+          <blockquote><p>“Pain is Transient, Glory is Eternal.”</p></blockquote>
+          <figcaption data-i18n="story.tattooCaption">The words of my tattoo. They remind me of the pain of my first year abroad and how I overcame it.</figcaption>
+        </figure>
+
+        <div class="two-cards">
+          <article class="card reveal">
+            <h3 data-i18n="story.leadTitle">How I lead</h3>
+            <p data-i18n="story.leadText">For me, leadership means first being a role model and then guiding others in the right direction. I want to be a leader people can trust and feel comfortable with, at work and outside of work. A servant leader makes mistakes, learns from them, and helps others grow.</p>
+          </article>
+          <article class="card reveal">
+            <h3 data-i18n="story.callingTitle">My calling</h3>
+            <p data-i18n="story.callingText">I believe my calling is to help people, like helping international athletes get the chance to study and play the sport they love in the United States.</p>
+          </article>
+        </div>
+
+        <div class="center reveal">
+          <a class="btn btn-primary" href="assets/docs/Reflection_Essays_Julio_Blanco.pdf" target="_blank" rel="noopener" data-i18n="story.essaysBtn">Read my full reflection essays (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RÉSUMÉ ============ -->
+    <section class="section section-alt" id="resume" aria-labelledby="resume-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">02</span>
+          <h2 id="resume-title" data-i18n="nav.resume">Résumé</h2>
+        </header>
+
+        <div class="cv-buttons reveal" id="cv-buttons">
+          <a class="btn btn-primary" data-cv="en" href="assets/docs/CV_Julio_Blanco_EN.pdf" target="_blank" rel="noopener" data-i18n="cv.btnEn">Download CV (English)</a>
+          <a class="btn btn-outline" data-cv="es" href="assets/docs/CV_Julio_Blanco_ES.pdf" target="_blank" rel="noopener" data-i18n="cv.btnEs">Download CV (Spanish)</a>
+        </div>
+
+        <div class="resume-grid">
+          <div class="resume-main">
+            <h3 class="sub-title reveal" data-i18n="cv.experience">Experience</h3>
+            <ol class="timeline">
+              <li class="timeline-item reveal">
+                <article class="card">
+                  <h4><span data-i18n="cv.job1Title">Placement Coordinator &amp; Digital Marketing</span> <span class="org">— New Vision Sports</span></h4>
+                  <p class="meta" data-i18n="cv.job1Meta">Sep 2025 – Present · Panama, USA &amp; remote</p>
+                  <ul class="bullets" data-i18n="cv.job1List">
+                    <li>Manage placement, athletic eligibility, admission, and visa processes for more than 75 international families.</li>
+                    <li>Coordinate meetings in English between families and coaches at NCAA, NAIA, and NJCAA institutions.</li>
+                    <li>Served on the organizing committee of an international soccer showcase in the Dominican Republic.</li>
+                  </ul>
+                </article>
+              </li>
+              <li class="timeline-item reveal">
+                <article class="card">
+                  <h4><span data-i18n="cv.job2Title">Marketing Intern</span> <span class="org">— Fisiobiss</span></h4>
+                  <p class="meta" data-i18n="cv.job2Meta">Starting January 2027 · Chile</p>
+                  <p data-i18n="cv.job2Text">Upcoming marketing internship at a Chilean company that sells natural supplements.</p>
+                </article>
+              </li>
+              <li class="timeline-item reveal">
+                <article class="card">
+                  <h4><span data-i18n="cv.job3Title">Sales &amp; Customer Service</span> <span class="org">— Carritos Pro</span></h4>
+                  <p class="meta" data-i18n="cv.job3Meta">Sep – Dec 2021 · UC Sports Complex, Santiago, Chile</p>
+                  <p data-i18n="cv.job3Text">Served more than 50 customers per shift at high-traffic events: sales, orders, and inventory control.</p>
+                </article>
+              </li>
+            </ol>
+
+            <h3 class="sub-title reveal" data-i18n="cv.education">Education</h3>
+            <ol class="timeline">
+              <li class="timeline-item reveal">
+                <article class="card">
+                  <h4 data-i18n="cv.edu1Title">Bachelor of Business Administration, Minor in Marketing</h4>
+                  <p class="org-line" data-i18n="cv.edu1Org">Sterling College, Kansas, USA</p>
+                  <p class="meta" data-i18n="cv.edu1Meta">Expected graduation: May 2027 · GPA 3.7/4.0</p>
+                </article>
+              </li>
+              <li class="timeline-item reveal">
+                <article class="card">
+                  <h4 data-i18n="cv.edu2Title">First-year studies in Business Administration</h4>
+                  <p class="org-line" data-i18n="cv.edu2Org">College of DuPage, Illinois, USA</p>
+                  <p class="meta">2023 – 2024 · GPA 3.9/4.0</p>
+                </article>
+              </li>
+              <li class="timeline-item reveal">
+                <article class="card">
+                  <h4 data-i18n="cv.edu3Title">Primary and Secondary Education</h4>
+                  <p class="org-line">Colegio Santa Cruz de Chicureo, Santiago, Chile</p>
+                  <p class="meta">2005 – 2022</p>
+                </article>
+              </li>
+            </ol>
+          </div>
+
+          <aside class="resume-side">
+            <div class="card reveal">
+              <h3 class="side-title" data-i18n="cv.honors">Honors &amp; Certifications</h3>
+              <ul class="honors">
+                <li>
+                  <strong>Phi Theta Kappa Honor Society</strong>
+                  <span data-i18n="cv.honor1">Inducted at College of DuPage; still a member by keeping a GPA above 3.5.</span>
+                </li>
+                <li>
+                  <strong>Social Media Internship Certificate</strong>
+                  <span data-i18n="cv.honor2">Hootsuite Academy (Spring 2024). Developed and launched a digital product on social media.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="card reveal">
+              <h3 class="side-title" data-i18n="cv.skills">Skills</h3>
+              <ul class="chips" data-i18n="cv.skillsList">
+                <li>Digital marketing</li><li>Business development</li><li>Sales</li><li>Client management</li><li>Market research</li><li>Project coordination</li><li>CRM &amp; Notion</li><li>Bilingual communication</li>
+              </ul>
+            </div>
+
+            <div class="card reveal">
+              <h3 class="side-title" data-i18n="cv.languages">Languages</h3>
+              <ul class="lang-list" data-i18n="cv.languagesList">
+                <li><strong>Spanish</strong> — Native</li>
+                <li><strong>English</strong> — Advanced professional</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">03</span>
+          <h2 id="projects-title" data-i18n="nav.projects">Projects</h2>
+        </header>
+
+        <div class="projects-grid">
+          <article class="card project-card reveal">
+            <div class="project-top"><span class="project-num" aria-hidden="true">01</span></div>
+            <p class="project-label" data-i18n="p1.label">BU499 Business Policy · November 2026</p>
+            <h3>Strategic Audit: On Holding AG</h3>
+            <ul class="tags" data-i18n="p1.tags"><li>Strategy</li><li>PESTEL</li><li>SWOT &amp; SFAS</li></ul>
+            <p data-i18n="p1.text">A full strategic audit of On, the Swiss premium sportswear company known for its CloudTec running shoes. I analyzed its current situation, governance, external and internal environment, and main strategic factors. I found that its premium strategy is working on margins, but sales growth is slowing, especially in the Americas. I recommended focusing on the core business at full price and treating new sports like football and golf as step-by-step bets.</p>
+            <a class="btn btn-outline btn-sm" href="assets/docs/Strategic_Audit_On_Holding_Julio_Blanco.pdf" target="_blank" rel="noopener" data-i18n="btn.downloadPdf">Download PDF</a>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-top"><span class="project-num" aria-hidden="true">02</span></div>
+            <p class="project-label" data-i18n="p2.label">BU499 Business Policy · November 2026</p>
+            <h3>Merger Pitch: Nike + Peloton</h3>
+            <ul class="tags" data-i18n="p2.tags"><li>M&amp;A</li><li>VRIO</li><li>Synergies</li></ul>
+            <p data-i18n="p2.text">A merger pitch to connect what athletes wear with how they train. I identified three synergies: global distribution through Nike stores, classes led by Nike athletes, and one fitness app that combines Nike and Peloton data. I recommended approving the merger with two conditions: keep Peloton as its own unit and focus on the app and memberships.</p>
+            <a class="btn btn-outline btn-sm" href="assets/docs/Merger_Pitch_Nike_Peloton_Julio_Blanco.pdf" target="_blank" rel="noopener" data-i18n="btn.downloadPdf">Download PDF</a>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-top"><span class="project-num" aria-hidden="true">03</span></div>
+            <p class="project-label" data-i18n="p3.label">AI Career Project · October 2026</p>
+            <h3>Radar Fisiobiss</h3>
+            <ul class="tags" data-i18n="p3.tags"><li>Competitor analysis</li><li>Social media</li><li>AI</li></ul>
+            <p data-i18n="p3.text">A competitor analysis website for the marketing team of Fisiobiss, a Chilean natural supplements company. Built with the help of AI, it shows in one place how eight competitors do marketing on social media, using only public data so anyone on the team can update it. It showed me that AI is a tool, not a shortcut: I still had to give it direction and check its work.</p>
+            <a class="btn btn-outline btn-sm" href="https://claude.ai/artifact/TjGGu9AoSuhGKqrsFBqaHZ" target="_blank" rel="noopener" data-i18n="btn.viewProject">View project</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LEADERSHIP ============ -->
+    <section class="section section-alt" id="leadership" aria-labelledby="leadership-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">04</span>
+          <h2 id="leadership-title" data-i18n="nav.leadership">Leadership</h2>
+        </header>
+
+        <ol class="lead-timeline">
+          <li class="lead-item reveal">
+            <h3><span data-i18n="lead.l1Title">School soccer team captain</span> <span class="place">· Chile</span></h3>
+            <p data-i18n="lead.l1Text">I was the captain of my school's soccer team. I made mistakes, but I learned that a leader has to learn from errors and get back up.</p>
+          </li>
+          <li class="lead-item lead-item-ball reveal">
+            <h3><span data-i18n="lead.l2Title">College student-athlete ⚽</span> <span class="place" data-i18n="lead.l2Place">· College of DuPage &amp; Sterling College</span></h3>
+            <p data-i18n="lead.l2Text">Four college seasons as a starting center back, balancing training, games, and travel with a full-time course load.</p>
+          </li>
+          <li class="lead-item reveal">
+            <h3><span data-i18n="lead.l3Title">International soccer showcase</span> <span class="place" data-i18n="lead.l3Place">· Dominican Republic</span></h3>
+            <p data-i18n="lead.l3Text">I served on the organizing committee with New Vision Sports. On site, I translated between English-speaking coaches and the Dominican athletes and staff, organized the games, and shared my story as an international student.</p>
+          </li>
+          <li class="lead-item reveal">
+            <h3>Placement Coordinator <span class="place">· New Vision Sports</span></h3>
+            <p data-i18n="lead.l4Text">I guide international families through placement, eligibility, admission, and visa processes, and lead meetings in English with NCAA, NAIA, and NJCAA coaches.</p>
+          </li>
+          <li class="lead-item reveal">
+            <h3><span data-i18n="lead.l5Title">Helping new international students</span> <span class="place">· Sterling College</span></h3>
+            <p data-i18n="lead.l5Text">I give new international freshmen tours of Sterling and advice so they can feel at home in a small town.</p>
+          </li>
+          <li class="lead-item reveal">
+            <h3><span data-i18n="lead.l6Title">Volunteer</span> <span class="place">· TECHO Chile</span></h3>
+            <p data-i18n="lead.l6Text">I volunteered in 13 community service days.</p>
+          </li>
+        </ol>
+
+        <figure class="gallery">
+          <figcaption class="gallery-caption reveal"><span data-i18n="lead.l3Title">International soccer showcase</span> <span class="place" data-i18n="lead.l3Place">· Dominican Republic</span></figcaption>
+          <div class="showcase-grid">
+            <div class="photo photo-sc-main reveal"><img src="assets/img/showcase-coaches.jpg" width="1400" height="931" loading="lazy" alt="Julio Blanco speaking to college coaches on the field at the New Vision Sports showcase" data-i18n-attr="alt:img.showcaseCoaches"></div>
+            <div class="photo photo-sc-talk reveal"><img src="assets/img/showcase-talk.jpg" width="1400" height="932" loading="lazy" alt="Julio Blanco sharing his story as an international student at a New Vision Sports event" data-i18n-attr="alt:img.showcaseTalk"></div>
+            <div class="photo photo-sc-field reveal"><img src="assets/img/showcase-field.jpg" width="931" height="1400" loading="lazy" alt="Julio Blanco on the field during the showcase games" data-i18n-attr="alt:img.showcaseField"></div>
+          </div>
+        </figure>
+
+        <figure class="gallery">
+          <figcaption class="gallery-caption reveal"><span data-i18n="lead.l2Title">College student-athlete ⚽</span> <span class="place">· Sterling College</span></figcaption>
+        <div class="photo-row">
+          <div class="photo photo-lineup reveal"><img src="assets/img/team-lineup.jpg" width="1400" height="933" loading="lazy" alt="Julio Blanco with his teammates in the Sterling College lineup before a game" data-i18n-attr="alt:img.lineup"></div>
+          <div class="photo photo-ball reveal"><img src="assets/img/soccer-ball.jpg" width="1400" height="933" loading="lazy" alt="Julio Blanco holding a soccer ball in his Sterling College uniform" data-i18n-attr="alt:img.ball"></div>
+        </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ BRAND ============ -->
+    <section class="section" id="brand" aria-labelledby="brand-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">05 · <span data-i18n="nav.brand">Brand</span></span>
+          <h2 id="brand-title" class="brand-headline" data-i18n="brand.headline">Modern. <span>Organized.</span> Fun.</h2>
+        </header>
+
+        <div class="brand-intro">
+          <p class="lead brand-text reveal" data-i18n="brand.text">I'm a bilingual business student from Chile who left home at 18, learned to live and work in another culture, and likes to help people. My career goal is to become a Digital Marketing Analyst in the consumer goods industry, especially in health and wellness. After graduating in May 2027, I plan to return to Chile, keep working, become independent, and spend more time with my family.</p>
+          <div class="photo photo-brand reveal"><img src="assets/img/sideline-smile.jpg" width="933" height="1400" loading="lazy" alt="Julio Blanco smiling on the sideline with the Sterling College team" data-i18n-attr="alt:img.sideline"></div>
+        </div>
+
+        <h3 class="sub-title reveal" data-i18n="brand.bringTitle">What I bring</h3>
+        <div class="bring-grid">
+          <article class="card bring-card reveal">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8"/><path d="M11 5c-.5 3.5-3 7-6.5 8.5"/><path d="m12 21 4.5-10 4.5 10"/><path d="M13.5 18h6"/></svg>
+            </span>
+            <h4 data-i18n="brand.b1Title">Bilingual</h4>
+            <p data-i18n="brand.b1Text">I can lead meetings in English and Spanish and connect people from different countries.</p>
+          </article>
+          <article class="card bring-card reveal">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/></svg>
+            </span>
+            <h4 data-i18n="brand.b2Title">International experience</h4>
+            <p data-i18n="brand.b2Text">I have worked with more than 75 international families and coaches from three collegiate organizations.</p>
+          </article>
+          <article class="card bring-card reveal">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg>
+            </span>
+            <h4 data-i18n="brand.b3Title">Maturity &amp; independence</h4>
+            <p data-i18n="brand.b3Text">I have lived on my own since I was 18 and learned to organize my time and solve problems by myself.</p>
+          </article>
+        </div>
+
+        <div class="letters-box card reveal">
+          <h3 class="side-title" data-i18n="brand.lettersTitle">Letters of recommendation</h3>
+          <!--
+            TO ADD A NEW LETTER:
+            1. Put the PDF in assets/docs/
+            2. Copy the <li> line below, paste it right under it, and change the name, role and PDF file name.
+          -->
+          <ul class="letters">
+            <li class="letter"><span class="letter-who"><strong>Rubén Guzmán</strong> <span>Assistant Men's Soccer Coach, Sterling College</span></span><a class="btn btn-outline btn-sm" href="assets/docs/Recommendation_Ruben_Guzman.pdf" target="_blank" rel="noopener" data-i18n="btn.viewLetter">View letter</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">06 · <span data-i18n="nav.contact">Contact</span></span>
+          <h2 id="contact-title" data-i18n="contact.title">Let's connect</h2>
+          <p class="contact-text" data-i18n="contact.text">I'm open to marketing and business opportunities in Chile and the United States.</p>
+        </header>
+
+        <ul class="contact-grid">
+          <li class="contact-card reveal">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg></span>
+            <span class="contact-label" data-i18n="contact.email">Email</span>
+            <a href="mailto:juliogabrielblanco@gmail.com">juliogabrielblanco<wbr>@gmail.com</a>
+          </li>
+          <li class="contact-card reveal">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 3h3.5l1.5 5-2.2 1.4a12 12 0 0 0 6.8 6.8L16 14l5 1.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span>
+            <span class="contact-label" data-i18n="contact.phone">Phone / WhatsApp</span>
+            <a href="tel:+56961578049">+56 9 6157 8049</a>
+          </li>
+          <li class="contact-card reveal">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.5v.01M12 16v-5.5M12 13a2.5 2.5 0 0 1 5 0v3"/></svg></span>
+            <span class="contact-label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/julio-blanco-864743295/" target="_blank" rel="noopener">linkedin.com/in/julio-blanco</a>
+          </li>
+          <li class="contact-card reveal">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+            <span class="contact-label" data-i18n="contact.location">Location</span>
+            <span data-i18n="contact.locationText">Sterling, Kansas, USA · Santiago, Chile</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footer.text">© 2026 Julio Blanco · Senior Portfolio, BU499 Business Policy, Sterling College</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#home" aria-label="Back to top" data-i18n-attr="aria-label:ui.toTop"><span aria-hidden="true">⚽</span></a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
